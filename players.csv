@@ -1,188 +1,35 @@
-ID,Player,Position
-
-A01,Ja'Marr Chase,WR
-A02,Puka Nacua,WR
-A03,Jonathon Taylor,RB
-A04,Amon-Ra St.Brown,WR
-
-
-B01,Saquon or Henry,RB
-B02,Hampton or Walker or Brown,RB
-B03,Malik Nabers,WR
-B04,Chris Olave,RB
-
-B05,Saquon or Henry,RB
-B06,Hampton or Walker or Brown,RB
-B07,Malik Nabers,WR
-B08,Chris Olave,RB
-
-B09,Malik Nabers,WR
-B10,Chris Olave,WR
-B11,AJ Brown,WR
-B12,Nico Collins,WR
-
-B13,Saquon or Henry,RB
-B14,Hampton or Walker or Brown,RB
-B15,Malik Nabers,WR
-B16,Chris Olave,RB
-
-
-C01,DeVonta Smith,WR																				
-C02,Cam Skattebo,RB																				
-C03,Ladd McConkey,WR																	
-C04,Emeka Egbuka,WR	
-
-C05,DeVonta Smith,WR																						
-C06,Cam Skattebo,RB																						
-C07,Ladd McConkey,WR																					
-C08,Emeka Egbuka,WR	
-
-C09,Travis Etienne Jr.,RB																					
-C10,Kyren Williams,RB																					
-C11,Cam Skattebo,RB																				
-C12,Quinshon Judkins,RB	
-
-C13,Cam Skattebo,RB																					
-C14,Travis Etienne Jr.,RB																					
-C15,Kyren Williams,RB																					
-C16,Quinshon Judkins,RB		
-
-C17,DeVonta Smith,WR																					
-C18,Cam Skattebo,RB																					
-C19,Ladd McConkey,WR																					
-C20,Emeka Egbuka,WR		
-
-C21,DeVonta Smith,WR																					
-C22,Cam Skattebo,RB																					
-C23,Ladd McConkey,WR																					
-C24,Emeka Egbuka,WR		
-
-C25,Travis Etienne Jr.,RB																					
-C26,Kyren Williams,RB																					
-C27,Cam Skattebo,RB																					
-C28,Quinshon Judkins,RB	
-
-C29,Cam Skattebo,RB																					
-C30,Travis Etienne Jr.,RB																					
-C31,Kyren Williams,RB																					
-C32,Quinshon Judkins,RB	
-
-C33,DeVonta Smith,WR																					
-C34,Ladd McConkey,WR																					
-C35,Emeka Egbuka,WR																					
-C36,Travis Etienne Jr.,RB	
-
-C37,DeVonta Smith,WR																					
-C38,Ladd McConkey,WR																					
-C39,Emeka Egbuka,WR																					
-C40,Cam Skattebo,RB	
-
-C41,DeVonta Smith,WR																					
-C42,Ladd McConkey,WR																					
-C43,Emeka Egbuka,WR																					
-C44,Cam Skattebo,RB	
-
-C45,DeVonta Smith,WR																				
-C46,Ladd McConkey,WR																					
-C47,Emeka Egbuka,WR																					
-C48,Cam Skattebo,RB	
-
-C49,DeVonta Smith,WR																				
-C50,Cam Skattebo,RB																				
-C51,Ladd McConkey,WR																	
-C52,Emeka Egbuka,WR	
-
-C53,DeVonta Smith,WR																						
-C54,Cam Skattebo,RB																						
-C55,Ladd McConkey,WR																					
-C56,Emeka Egbuka,WR	
-
-C57,Travis Etienne Jr.,RB																					
-C58,Kyren Williams,RB																					
-C59,Cam Skattebo,RB																				
-C60,Quinshon Judkins,RB	
-
-C61,Cam Skattebo,RB																					
-C62,Travis Etienne Jr.,RB																					
-C63,Kyren Williams,RB																					
-C64,Quinshon Judkins,RB		
-
-D65,D'Andre Swift,RB																					
-D66,David Montgomery,RB																				
-D67,Bhaysul Tuten,RB																			
-D68,Williams or Moore Tate,WR		
-
-D69,Jameson Williams,WR																					
-D70,DJ Moore,WR																		
-D71,Carnell Tate,WR																				
-D72,Swift or Monty or Tuten,RB																					
-
-D73,D'Andre Swift,RB																					
-D74,David Montgomery,RB																				
-D75,Bhaysul Tuten,RB																			
-D76,Williams or Moore Tate,WR																					
-
-D76,D'Andre Swift,RB																					
-D77,David Montgomery,RB																				
-D78,Bhaysul Tuten,RB																			
-D79,Williams or Moore Tate,WR																				
-
-D80,D'Andre Swift,RB																					
-D81,David Montgomery,RB																				
-D82,Bhaysul Tuten,RB																			
-D83,Williams or Moore Tate,WR		
-
-D84,Jameson Williams,WR																					
-D85,DJ Moore,WR																		
-D86,Carnell Tate,WR																				
-D87,Swift or Monty or Tuten,RB																					
-
-D88,D'Andre Swift,RB																					
-D89,David Montgomery,RB																				
-D90,Bhaysul Tuten,RB																			
-D91,Williams or Moore Tate,WR																					
-
-D92,D'Andre Swift,RB																					
-D93,David Montgomery,RB																				
-D94,Bhaysul Tuten,RB																			
-D95,Williams or Moore Tate,WR		
-
-D96,Jameson Williams,WR																					
-D97,DJ Moore,WR																		
-D98,Carnell Tate,WR																				
-D99,Swift or Monty or Tuten,RB
-
-D100,Jameson Williams,WR																					
-D101,DJ Moore,WR																		
-D102,Carnell Tate,WR																				
-D103,Swift or Monty or Tuten,RB																				
-
-D104,Jameson Williams,WR																					
-D105,DJ Moore,WR																		
-D106,Carnell Tate,WR																				
-D107,Swift or Monty or Tuten,RB																				
-
-D108,Jameson Williams,WR																					
-D109,DJ Moore,WR																		
-D110,Carnell Tate,WR																				
-D111,Swift or Monty or Tuten,RB
-
-D112,Jameson Williams,WR																					
-D113,DJ Moore,WR																		
-D114,Carnell Tate,WR																				
-D115,Swift or Monty or Tuten,RB
-
-D116,Jameson Williams,WR																					
-D117,DJ Moore,WR																		
-D118,Carnell Tate,WR																				
-D119,Swift or Monty or Tuten,RB
-
-D120,Jameson Williams,WR																					
-D121,DJ Moore,WR																		
-D122,Carnell Tate,WR																				
-D123,Swift or Monty or Tuten,RB
-
-D124,Jameson Williams,WR																					
-D125,DJ Moore,WR																		
-D126,Carnell Tate,WR																				
-D127,Swift or Monty or Tuten,RB
+P01,Ja'Marr Chase,WR
+P02,Puka Nacua,WR
+P03,Jonathan Taylor,RB
+P04,Amon-Ra St. Brown,WR
+P05,Saquon or Henry,RB
+P06,Hampton or Walker or Brown,RB
+P07,Malik Nabers,WR
+P08,Chris Olave,WR
+P09,DeVonta Smith,WR
+P10,Cam Skattebo,RB
+P11,Ladd McConkey,WR
+P12,Emeka Egbuka,WR
+P13,Travis Etienne Jr.,RB
+P14,Kyren Williams,RB
+P15,Quinshon Judkins,RB
+P16,D'Andre Swift,RB
+P17,David Montgomery,RB
+P18,Bhaysul Tuten,RB
+P19,Jameson Williams,WR
+P20,DJ Moore,WR
+P21,Carnell Tate,WR
+P22,Williams or Moore or Tate,WR
+P23,Swift or Monty or Tuten,RB
+P24,Jaxson Dart,QB
+P25,Caleb Williams,QB
+P26,Justin Herbert,QB
+P27,Rico or Kenny,RB
+P28,Tucker Kraft,TE
+P29,Dallas Goedert,TE
+P30,J.K. Dobbins,RB
+P31,Isaiah Likely,TE
+P32,Blake Corum,RB
+P33,Stefon Diggs,WR
+P34,Kenyon Sadiq,TE
+P35,Romeo Doubs,WR
